@@ -38,7 +38,7 @@ predicted_class = label_reverse[prediction]
 print(f"\n🩺 Prediction: The patient is likely {predicted_class}.")
 
 
-os.environ["GOOGLE_API_KEY"] = "AIzaSyCL4EdWZKBhZ071MdOuPSXGfx8-OAwfuKg"
+os.environ["GOOGLE_API_KEY"] = "Gemini API key"
 genai.configure(api_key=os.environ["GOOGLE_API_KEY"])
 
 # --- Step 4: Use OpenAI to suggest diet ---
